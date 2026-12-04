@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_crm_reminder_log_list" model="ir.ui.view">
+        <field name="name">crm.reminder.log.list</field>
+        <field name="model">crm.reminder.log</field>
+        <field name="arch" type="xml">
+            <list string="Reminder Logs" create="false" edit="false">
+                <field name="activity_id"/>
+                <field name="user_id"/>
+                <field name="event_type"/>
+                <field name="event_date"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_crm_reminder_log" model="ir.actions.act_window">
+        <field name="name">Reminder Logs</field>
+        <field name="res_model">crm.reminder.log</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <menuitem
+        id="menu_crm_reminder_log"
+        name="Reminder Logs"
+        parent="crm.crm_menu_config"
+        action="action_crm_reminder_log"
+        sequence="100"
+    />
+
+</odoo>

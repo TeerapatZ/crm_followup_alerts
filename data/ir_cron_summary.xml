@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ir_cron_crm_followup_summary" model="ir.cron">
+        <field name="name">CRM Smart Follow-up: Bi-weekly Summary Report</field>
+        <field name="model_id" ref="model_crm_reminder_log"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_send_summary_report()</field>
+        <field name="interval_number">14</field>
+        <field name="interval_type">days</field>
+        <field name="active" eval="True"/>
+    </record>
+</odoo>
