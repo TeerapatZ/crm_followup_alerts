@@ -13,12 +13,13 @@
 4. [Installation](#installation)
 5. [Configuration](#configuration)
 6. [Usage](#usage)
-7. [Data model](#data-model)
-8. [Security](#security)
-9. [Automated tests](#automated-tests)
-10. [Project structure](#project-structure)
-11. [Known limitations](#known-limitations)
-12. [Project process and milestones](#project-process-and-milestones)
+7. [Screenshots](#screenshots)
+8. [Data model](#data-model)
+9. [Security](#security)
+10. [Automated tests](#automated-tests)
+11. [Project structure](#project-structure)
+12. [Known limitations](#known-limitations)
+13. [Project process and milestones](#project-process-and-milestones)
 
 ## Why this addon
 
@@ -53,6 +54,10 @@ flowchart TD
     J --> L
     L --> M[Email Summary Report to managers]
 ```
+
+Overview used in the final presentation:
+
+![How it works](docs/images/how-it-works.png)
 
 Rules enforced by the code:
 
@@ -108,6 +113,30 @@ Example Summary Report:
 | Salesperson | Reminders sent | Escalations | Completed |
 | --- | --- | --- | --- |
 | Mitchell Admin | 5 | 1 | 2 |
+
+## Screenshots
+
+**Reminder Logs** (CRM > Configuration > Reminder Logs): reminders, escalations and completed events recorded per activity and salesperson.
+
+![Reminder Logs list](docs/images/reminder-logs.png)
+
+**Outgoing emails** (Settings > Technical > Emails): reminder and escalation emails sent by the daily action, and the Summary Report email on top.
+
+![Emails sent by the addon](docs/images/emails-sent.png)
+
+**Summary Report** as received in the manager's mailbox:
+
+![Summary Report email](docs/images/summary-report-email.png)
+
+**Settings** (Settings > CRM Follow-up): escalation threshold, additional manager email and daily reminder time.
+
+![CRM Follow-up settings](docs/images/settings.png)
+
+**Scheduled actions** (Settings > Technical > Scheduled Actions): the daily reminder action and the 14-day Summary Report action.
+
+![Daily Reminders scheduled action](docs/images/scheduled-action-daily.png)
+
+![Summary Report scheduled action](docs/images/scheduled-action-summary.png)
 
 ## Data model
 
