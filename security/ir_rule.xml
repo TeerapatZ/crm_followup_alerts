@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="crm_reminder_log_rule_own" model="ir.rule">
+        <field name="name">Reminder Log: own records only</field>
+        <field name="model_id" ref="model_crm_reminder_log"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+
+    <record id="crm_reminder_log_rule_admin" model="ir.rule">
+        <field name="name">Reminder Log: administrators see all</field>
+        <field name="model_id" ref="model_crm_reminder_log"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('base.group_system'))]"/>
+    </record>
+</odoo>
